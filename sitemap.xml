@@ -25,6 +25,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dumaskald.com/releases/vichnist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dumaskald.com/releases/vichnist/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://dumaskald.com/ua/releases/vichnist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dumaskald.com/releases/vichnist/" />
+    <image:image>
+      <image:loc>https://dumaskald.com/assets/covers/vichnist.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dumaskald.com/releases/tuman/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://dumaskald.com/releases/tuman/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://dumaskald.com/ua/releases/tuman/" />
@@ -199,6 +208,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dumaskald.com/about/" />
     <image:image>
       <image:loc>https://dumaskald.com/assets/images/dumaskald-portrait.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dumaskald.com/ua/releases/vichnist/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dumaskald.com/releases/vichnist/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://dumaskald.com/ua/releases/vichnist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dumaskald.com/releases/vichnist/" />
+    <image:image>
+      <image:loc>https://dumaskald.com/assets/covers/vichnist.webp</image:loc>
     </image:image>
   </url>
   <url>
