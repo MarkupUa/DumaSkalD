@@ -32,6 +32,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/vichnist.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zoTN-_yInGk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald – Вічність (Vichnist) | Ukrainian Dark Ritual Folk (Official Visualizer)</video:title>
+      <video:description>Vichnist (Вічність) by DumaSkalD is a dark ritual folk journey through love, fate and the passage of time. Ancient Ukrainian poetry meets Nordic atmosphere, powerful drums and haunting chants. Life fades, but the song remains.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zoTN-_yInGk</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-12-01T11:05:02-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/releases/tuman/</loc>
@@ -218,6 +226,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/vichnist.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zoTN-_yInGk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald – Вічність (Vichnist) | Ukrainian Dark Ritual Folk (Official Visualizer)</video:title>
+      <video:description>«Вічність» від DumaSkalD — темна ритуальна фолк-подорож крізь любов, долю та плин часу. Давня українська поезія зустрічається з північною атмосферою, потужними барабанами й моторошними співами. Життя згасає, але пісня залишається.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zoTN-_yInGk</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-12-01T11:05:02-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/ua/releases/tuman/</loc>
