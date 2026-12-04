@@ -289,5 +289,22 @@
     "videoDuration": "PT4M2S",
     "videoThumbnailUrl": "https://i.ytimg.com/vi/zoTN-_yInGk/maxresdefault.jpg",
     "videoSourceUrl": "https://www.youtube.com/watch?v=zoTN-_yInGk"
+  },
+  {
+    "id": "11",
+    "slug": "chervona-kalyna",
+    "title": "Chervona Kalyna",
+    "ukrainianTitle": "Червона калина",
+    "releaseDate": "2026-12-07",
+    "type": "Single",
+    "status": "upcoming",
+    "cover": "assets/covers/chervona-kalyna.webp",
+    "coverWidth": 800,
+    "descriptionEN": "Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.",
+    "descriptionUA": "«Червона калина» — темний український ритуальний фолк-гімн стійкості, пам’яті предків і пробудження.",
+    "aboutTextEN": "Heavy war drums, haunting tagelharpa and solemn chants rise from the cold earth.",
+    "aboutTextUA": "Важкі бойові барабани, моторошна тагельгарпа й урочисті співи здіймаються з холодної землі.",
+    "sourceUrl": "https://distrokid.com/hyperfollow/dumaskald/chervona-kalyna",
+    "presaveUrl": "https://distrokid.com/spotify/auth/?action=hyperfollow&artistNameShortcut=dumaskald&albumIdShortcut=chervona-kalyna"
   }
 ]

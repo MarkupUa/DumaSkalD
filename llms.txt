@@ -108,6 +108,12 @@ English content is at the root. Ukrainian content is under /ua/ (language code u
   https://www.amazon.com/gp/product/B0HJV7FQ15
   Official visualizer: https://www.youtube.com/watch?v=iWiIAuZ38k8
 
+## Announced upcoming singles
+- [Chervona Kalyna / Червона калина](https://dumaskald.com/releases/chervona-kalyna/): scheduled for 2026-12-07; not yet listed as published.
+  [Українська сторінка](https://dumaskald.com/ua/releases/chervona-kalyna/) · [Spotify pre-save](https://distrokid.com/spotify/auth/?action=hyperfollow&artistNameShortcut=dumaskald&albumIdShortcut=chervona-kalyna)
+  EN: Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.
+  UK: «Червона калина» — темний український ритуальний фолк-гімн стійкості, пам’яті предків і пробудження.
+
 ## Official artist profiles
 - https://open.spotify.com/artist/5XTscz9Z99X9YJG1j5FFIj
 - https://music.apple.com/si/artist/dumaskald/6811869897
