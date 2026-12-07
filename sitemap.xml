@@ -32,6 +32,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/chervona-kalyna.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MI_AKgdllwM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald – Червона калина (Chervona Kalyna) | Ukrainian Dark Ritual Folk | Official Visualizer</video:title>
+      <video:description>Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening. Heavy war drums, haunting tagelharpa and solemn chants rise from the cold earth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/MI_AKgdllwM</video:player_loc>
+      <video:duration>233</video:duration>
+      <video:publication_date>2026-12-07T08:00:05-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/releases/vichnist/</loc>
@@ -235,6 +243,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/chervona-kalyna.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MI_AKgdllwM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald – Червона калина (Chervona Kalyna) | Ukrainian Dark Ritual Folk | Official Visualizer</video:title>
+      <video:description>«Червона калина» — темний український ритуальний фолк-гімн стійкості, пам’яті предків і пробудження. Важкі бойові барабани, моторошна тагельгарпа й урочисті співи здіймаються з холодної землі.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/MI_AKgdllwM</video:player_loc>
+      <video:duration>233</video:duration>
+      <video:publication_date>2026-12-07T08:00:05-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/ua/releases/vichnist/</loc>

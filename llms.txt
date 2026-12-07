@@ -22,6 +22,7 @@ English content is at the root. Ukrainian content is under /ua/ (language code u
   https://music.apple.com/us/album/chervona-kalyna-single/6822705209?uo=4
   https://music.youtube.com/watch?v=d0HiA7AUCgE
   https://www.amazon.com/gp/product/B0HN1XS2GR
+  Official visualizer: https://www.youtube.com/watch?v=MI_AKgdllwM
 - [Vichnist / Вічність](https://dumaskald.com/releases/vichnist/): single, released 2026-11-30.
   [Українська сторінка](https://dumaskald.com/ua/releases/vichnist/)
   EN: Vichnist (Вічність) by DumaSkalD is a dark ritual folk journey through love, fate and the passage of time.
