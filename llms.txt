@@ -14,6 +14,14 @@ English content is at the root. Ukrainian content is under /ua/ (language code u
 - [Дискографія (uk)](https://dumaskald.com/ua/releases/)
 
 ## Published singles
+- [Chervona Kalyna / Червона калина](https://dumaskald.com/releases/chervona-kalyna/): single, released 2026-12-07.
+  [Українська сторінка](https://dumaskald.com/ua/releases/chervona-kalyna/)
+  EN: Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.
+  UK: «Червона калина» — темний український ритуальний фолк-гімн стійкості, пам’яті предків і пробудження.
+  https://open.spotify.com/album/6I8rVF6azWuOeKrJ7n5rmE
+  https://music.apple.com/us/album/chervona-kalyna-single/6822705209?uo=4
+  https://music.youtube.com/watch?v=d0HiA7AUCgE
+  https://www.amazon.com/gp/product/B0HN1XS2GR
 - [Vichnist / Вічність](https://dumaskald.com/releases/vichnist/): single, released 2026-11-30.
   [Українська сторінка](https://dumaskald.com/ua/releases/vichnist/)
   EN: Vichnist (Вічність) by DumaSkalD is a dark ritual folk journey through love, fate and the passage of time.
@@ -107,12 +115,6 @@ English content is at the root. Ukrainian content is under /ua/ (language code u
   https://music.youtube.com/watch?v=GSuv0Rn51pI
   https://www.amazon.com/gp/product/B0HJV7FQ15
   Official visualizer: https://www.youtube.com/watch?v=iWiIAuZ38k8
-
-## Announced upcoming singles
-- [Chervona Kalyna / Червона калина](https://dumaskald.com/releases/chervona-kalyna/): scheduled for 2026-12-07; not yet listed as published.
-  [Українська сторінка](https://dumaskald.com/ua/releases/chervona-kalyna/) · [Spotify pre-save](https://distrokid.com/spotify/auth/?action=hyperfollow&artistNameShortcut=dumaskald&albumIdShortcut=chervona-kalyna)
-  EN: Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.
-  UK: «Червона калина» — темний український ритуальний фолк-гімн стійкості, пам’яті предків і пробудження.
 
 ## Official artist profiles
 - https://open.spotify.com/artist/5XTscz9Z99X9YJG1j5FFIj

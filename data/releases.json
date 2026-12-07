@@ -297,7 +297,7 @@
     "ukrainianTitle": "Червона калина",
     "releaseDate": "2026-12-07",
     "type": "Single",
-    "status": "upcoming",
+    "status": "released",
     "cover": "assets/covers/chervona-kalyna.webp",
     "coverWidth": 800,
     "descriptionEN": "Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.",
@@ -305,6 +305,9 @@
     "aboutTextEN": "Heavy war drums, haunting tagelharpa and solemn chants rise from the cold earth.",
     "aboutTextUA": "Важкі бойові барабани, моторошна тагельгарпа й урочисті співи здіймаються з холодної землі.",
     "sourceUrl": "https://distrokid.com/hyperfollow/dumaskald/chervona-kalyna",
-    "presaveUrl": "https://distrokid.com/spotify/auth/?action=hyperfollow&artistNameShortcut=dumaskald&albumIdShortcut=chervona-kalyna"
+    "spotifyUrl": "https://open.spotify.com/album/6I8rVF6azWuOeKrJ7n5rmE",
+    "amazonUrl": "https://www.amazon.com/gp/product/B0HN1XS2GR",
+    "appleMusicUrl": "https://music.apple.com/us/album/chervona-kalyna-single/6822705209?uo=4",
+    "youtubeMusicUrl": "https://music.youtube.com/watch?v=d0HiA7AUCgE"
   }
 ]
