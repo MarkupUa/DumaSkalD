@@ -22,6 +22,7 @@ English content is at the root. Ukrainian content is under /ua/ (language code u
   https://music.apple.com/si/album/temnyi-shliub-single/6826273484
   https://music.youtube.com/watch?v=8qgNr2XtYjI
   https://www.amazon.com/gp/product/B0HP3HJCC7
+  Official visualizer: https://www.youtube.com/watch?v=04hlbpQMNUs
 - [Chervona Kalyna / Червона калина](https://dumaskald.com/releases/chervona-kalyna/): single, released 2026-12-07.
   [Українська сторінка](https://dumaskald.com/ua/releases/chervona-kalyna/)
   EN: Chervona Kalyna is a dark Ukrainian ritual folk anthem of resilience, ancestral memory and awakening.

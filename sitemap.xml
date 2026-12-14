@@ -32,6 +32,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/temnyi-shliub.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/04hlbpQMNUs/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald — Темний шлюб | Українська козацька балада • Dark Ritual Folk (Official Visualizer)</video:title>
+      <video:description>Temnyi Shliub by DumaSkalD transforms a haunting Ukrainian folk ballad into a dark ritual of grief, memory and eternal rest. A fallen Cossack. A grieving horse. A mother waiting for a son who will never return.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/04hlbpQMNUs</video:player_loc>
+      <video:duration>160</video:duration>
+      <video:publication_date>2026-12-14T00:17:50-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/releases/chervona-kalyna/</loc>
@@ -252,6 +260,14 @@
     <image:image>
       <image:loc>https://dumaskald.com/assets/covers/temnyi-shliub.webp</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/04hlbpQMNUs/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DumaSkald — Темний шлюб | Українська козацька балада • Dark Ritual Folk (Official Visualizer)</video:title>
+      <video:description>«Темний шлюб» від DumaSkalD перетворює моторошну українську народну баладу на темний ритуал скорботи, пам’яті та вічного спокою. Полеглий козак. Кінь у жалобі. Мати, яка чекає на сина, що вже ніколи не повернеться.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/04hlbpQMNUs</video:player_loc>
+      <video:duration>160</video:duration>
+      <video:publication_date>2026-12-14T00:17:50-08:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dumaskald.com/ua/releases/chervona-kalyna/</loc>
