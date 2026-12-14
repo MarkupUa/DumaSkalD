@@ -315,5 +315,25 @@
     "videoDuration": "PT3M53S",
     "videoThumbnailUrl": "https://i.ytimg.com/vi/MI_AKgdllwM/maxresdefault.jpg",
     "videoSourceUrl": "https://www.youtube.com/watch?v=MI_AKgdllwM"
+  },
+  {
+    "id": "12",
+    "slug": "temnyi-shliub",
+    "title": "Temnyi Shliub",
+    "ukrainianTitle": "Темний шлюб",
+    "releaseDate": "2026-12-14",
+    "type": "Single",
+    "status": "released",
+    "cover": "assets/covers/temnyi-shliub.webp",
+    "coverWidth": 800,
+    "descriptionEN": "Temnyi Shliub by DumaSkalD transforms a haunting Ukrainian folk ballad into a dark ritual of grief, memory and eternal rest.",
+    "descriptionUA": "«Темний шлюб» від DumaSkalD перетворює моторошну українську народну баладу на темний ритуал скорботи, пам’яті та вічного спокою.",
+    "aboutTextEN": "A fallen Cossack. A grieving horse. A mother waiting for a son who will never return.",
+    "aboutTextUA": "Полеглий козак. Кінь у жалобі. Мати, яка чекає на сина, що вже ніколи не повернеться.",
+    "sourceUrl": "https://distrokid.com/hyperfollow/dumaskald/temnyi-shliub",
+    "spotifyUrl": "https://open.spotify.com/album/6vhMxKmPsZZM6MaGPL1sDL",
+    "amazonUrl": "https://www.amazon.com/gp/product/B0HP3HJCC7",
+    "appleMusicUrl": "https://music.apple.com/si/album/temnyi-shliub-single/6826273484",
+    "youtubeMusicUrl": "https://music.youtube.com/watch?v=8qgNr2XtYjI"
   }
 ]
